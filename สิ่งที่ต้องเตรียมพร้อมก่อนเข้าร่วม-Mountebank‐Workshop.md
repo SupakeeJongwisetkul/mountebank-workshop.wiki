@@ -20,7 +20,7 @@ Welcome to the mountebank-workshop wiki!
 
 ## วิธีดาวน์โหลดและติดตั้ง postman
 สามารถดาวน์โหลดและติดตั้งบนเครื่อง Windows, Mac และ Linux [ดาวน์โหลดและติดตั้งที่นี่](https://www.postman.com/downloads/)
-## วิธีดาวน์โหลดและติดตั้ง postman  Visual Studio Code
+## วิธีดาวน์โหลดและติดตั้ง Visual Studio Code
 สามารถดาวน์โหลดและติดตั้งบนเครื่อง Windows, Mac  [ดาวน์โหลดและติดตั้งที่นี่](https://code.visualstudio.com/download)
 
 ## วิธีใช้งาน mountebank เบื้องต้น
