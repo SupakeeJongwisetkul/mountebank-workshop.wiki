@@ -37,9 +37,10 @@ Welcome to the mountebank-workshop wiki!
             "stubs": [
 }
 ``` 
-1. ตั้ง request ใน stubs 
+4. ตั้ง request ใน stubs 
 ```Java
-                       "predicates": [
+                       
+"predicates": [
                         {
                             "caseSensitive": true,
                             "deepEquals": {
@@ -60,8 +61,13 @@ Welcome to the mountebank-workshop wiki!
                                     "password": "12345678"
                                 }
                             }
-                        }```
-4. ตั้งค่า response ใน stubs 
+                        }. 
+```
+
+
+5. ตั้งค่า response ใน stubs  
+
+
 ```java
 "responses": [
                         {
@@ -84,7 +90,7 @@ Welcome to the mountebank-workshop wiki!
                     ]
 ```
 
-5. เมื่อพร้อมแล้วใช้คำสั่งเพื่อเริ่มทำงานโดย ``mb start --configfile imposters.json``
+6. เมื่อพร้อมแล้วใช้คำสั่งเพื่อเริ่มทำงานโดย ``mb start --configfile imposters.json``
 
 
 
