@@ -61,7 +61,7 @@ Welcome to the mountebank-workshop wiki!
                                 }
                             }
                         }```
-1. ตั้งค่า response ใน stubs 
+4. ตั้งค่า response ใน stubs 
 ```java
 "responses": [
                         {
@@ -84,7 +84,14 @@ Welcome to the mountebank-workshop wiki!
                     ]
 ```
 
-1. 
+5. เมื่อพร้อมแล้วใช้คำสั่งเพื่อเริ่มทำงานโดย ``mb start --configfile imposters.json``
+
+
+
+
+
+
+
                       
 
 
