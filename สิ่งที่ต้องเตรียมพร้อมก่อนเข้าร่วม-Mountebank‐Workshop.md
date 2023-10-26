@@ -29,13 +29,17 @@ Welcome to the mountebank-workshop wiki!
 1. เปิดไฟล์ ใน Visual Studio Code 
 1. ตั้งค่าไฟล์ โดย
 ```java
-    "imposters": [
+    {"imposters": [
         {
             "port": 8080,
             "protocol": "http",
             "name": "login",
             "stubs": [
+]
 }
+]
+}
+
 ``` 
 4. ตั้ง request ใน stubs 
 
