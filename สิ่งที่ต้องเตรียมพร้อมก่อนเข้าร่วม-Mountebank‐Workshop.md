@@ -25,7 +25,7 @@ Welcome to the mountebank-workshop wiki!
 
 ## วิธีใช้งาน mountebank เบื้องต้น
 
-1. สร้างไฟล์ imposter.json br
+1. สร้างไฟล์ imposter.json 
 1. เปิดไฟล์ ใน Visual Studio Code 
 1. ตั้งค่าไฟล์ โดย
 ```java
